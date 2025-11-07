@@ -1,0 +1,170 @@
+[
+  {
+    "item_name": "તારીખ: 18-8-2025",
+    "min_price": 18.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      18.0,
+      2025.0
+    ],
+    "raw_text": " તારીખ: 18-8-2025  ",
+    "city": "unjha",
+    "row_index": 1,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQWnLPcKz58FeauaSqk55PKsmaEfAtQ06KmcjyMlOGsY28Fl6qQ6aMquYPuMEWrb6jGv8A6hOM4u2Pd/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:34.769417",
+    "raw_data": [
+      "",
+      "તારીખ: 18-8-2025",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "20kg",
+    "min_price": 20.0,
+    "max_price": null,
+    "unit": "kg",
+    "prices_found": [
+      20.0
+    ],
+    "raw_text": " 20kg  ",
+    "city": "unjha",
+    "row_index": 2,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQWnLPcKz58FeauaSqk55PKsmaEfAtQ06KmcjyMlOGsY28Fl6qQ6aMquYPuMEWrb6jGv8A6hOM4u2Pd/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:34.769481",
+    "raw_data": [
+      "",
+      "20kg",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "નોંધ: જન્માષ્ટમીની 15-8 થી 17-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+    "min_price": 15.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      15.0,
+      17.0,
+      2025.0
+    ],
+    "raw_text": "  નોંધ: જન્માષ્ટમીની 15-8 થી 17-8-2025 સુધી યાર્ડમાં રજા રહેશે.  ",
+    "city": "unjha",
+    "row_index": 4,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQWnLPcKz58FeauaSqk55PKsmaEfAtQ06KmcjyMlOGsY28Fl6qQ6aMquYPuMEWrb6jGv8A6hOM4u2Pd/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:34.769576",
+    "raw_data": [
+      " ",
+      "નોંધ: જન્માષ્ટમીની 15-8 થી 17-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "જીરૂ",
+    "min_price": 3300.0,
+    "max_price": 3830.0,
+    "unit": "per kg",
+    "prices_found": [
+      3300.0,
+      3830.0
+    ],
+    "raw_text": " જીરૂ 3,300 3,830",
+    "city": "unjha",
+    "row_index": 6,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQWnLPcKz58FeauaSqk55PKsmaEfAtQ06KmcjyMlOGsY28Fl6qQ6aMquYPuMEWrb6jGv8A6hOM4u2Pd/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:34.769662",
+    "raw_data": [
+      "",
+      "જીરૂ",
+      "3,300",
+      "3,830"
+    ]
+  },
+  {
+    "item_name": "વરિયાળી",
+    "min_price": 1150.0,
+    "max_price": 3600.0,
+    "unit": "per kg",
+    "prices_found": [
+      1150.0,
+      3600.0
+    ],
+    "raw_text": " વરિયાળી 1150 3600",
+    "city": "unjha",
+    "row_index": 7,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQWnLPcKz58FeauaSqk55PKsmaEfAtQ06KmcjyMlOGsY28Fl6qQ6aMquYPuMEWrb6jGv8A6hOM4u2Pd/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:34.769717",
+    "raw_data": [
+      "",
+      "વરિયાળી",
+      "1150",
+      "3600"
+    ]
+  },
+  {
+    "item_name": "ઇસબગુલ",
+    "min_price": 1680.0,
+    "max_price": 2375.0,
+    "unit": "per kg",
+    "prices_found": [
+      1680.0,
+      2375.0
+    ],
+    "raw_text": " ઇસબગુલ 1680 2375",
+    "city": "unjha",
+    "row_index": 8,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQWnLPcKz58FeauaSqk55PKsmaEfAtQ06KmcjyMlOGsY28Fl6qQ6aMquYPuMEWrb6jGv8A6hOM4u2Pd/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:34.769766",
+    "raw_data": [
+      "",
+      "ઇસબગુલ",
+      "1680",
+      "2375"
+    ]
+  },
+  {
+    "item_name": "સુવા",
+    "min_price": 1205.0,
+    "max_price": 1331.0,
+    "unit": "per kg",
+    "prices_found": [
+      1205.0,
+      1331.0
+    ],
+    "raw_text": " સુવા 1205 1331",
+    "city": "unjha",
+    "row_index": 15,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQWnLPcKz58FeauaSqk55PKsmaEfAtQ06KmcjyMlOGsY28Fl6qQ6aMquYPuMEWrb6jGv8A6hOM4u2Pd/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:34.769998",
+    "raw_data": [
+      "",
+      "સુવા",
+      "1205",
+      "1331"
+    ]
+  },
+  {
+    "item_name": "અજમો",
+    "min_price": 1052.0,
+    "max_price": 1942.0,
+    "unit": "per kg",
+    "prices_found": [
+      1052.0,
+      1942.0
+    ],
+    "raw_text": " અજમો 1052 1942",
+    "city": "unjha",
+    "row_index": 16,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQWnLPcKz58FeauaSqk55PKsmaEfAtQ06KmcjyMlOGsY28Fl6qQ6aMquYPuMEWrb6jGv8A6hOM4u2Pd/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:34.770046",
+    "raw_data": [
+      "",
+      "અજમો",
+      "1052",
+      "1942"
+    ]
+  }
+]

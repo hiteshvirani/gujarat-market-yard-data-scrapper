@@ -1,0 +1,275 @@
+[
+  {
+    "item_name": "તારીખ: 12-8-2025",
+    "min_price": 12.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      12.0,
+      2025.0
+    ],
+    "raw_text": " તારીખ: 12-8-2025  ",
+    "city": "morbi",
+    "row_index": 1,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.415416",
+    "raw_data": [
+      "",
+      "તારીખ: 12-8-2025",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "20kg",
+    "min_price": 20.0,
+    "max_price": null,
+    "unit": "kg",
+    "prices_found": [
+      20.0
+    ],
+    "raw_text": " 20kg  ",
+    "city": "morbi",
+    "row_index": 2,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.415487",
+    "raw_data": [
+      "",
+      "20kg",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "નોંધ: જન્માષ્ટમીની 13-8 થી 18-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+    "min_price": 13.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      13.0,
+      18.0,
+      2025.0
+    ],
+    "raw_text": " નોંધ: જન્માષ્ટમીની 13-8 થી 18-8-2025 સુધી યાર્ડમાં રજા રહેશે.  ",
+    "city": "morbi",
+    "row_index": 4,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.415591",
+    "raw_data": [
+      "",
+      "નોંધ: જન્માષ્ટમીની 13-8 થી 18-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "ઘઉં",
+    "min_price": 506.0,
+    "max_price": 546.0,
+    "unit": "per kg",
+    "prices_found": [
+      506.0,
+      546.0
+    ],
+    "raw_text": " ઘઉં  506 546",
+    "city": "morbi",
+    "row_index": 7,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.415719",
+    "raw_data": [
+      "",
+      "ઘઉં ",
+      "506",
+      "546"
+    ]
+  },
+  {
+    "item_name": "મગફળી જીણી",
+    "min_price": 590.0,
+    "max_price": 956.0,
+    "unit": "per kg",
+    "prices_found": [
+      590.0,
+      956.0
+    ],
+    "raw_text": " મગફળી જીણી 590 956",
+    "city": "morbi",
+    "row_index": 9,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.415807",
+    "raw_data": [
+      "",
+      "મગફળી જીણી",
+      "590",
+      "956"
+    ]
+  },
+  {
+    "item_name": "જીરૂ",
+    "min_price": 3100.0,
+    "max_price": 3500.0,
+    "unit": "per kg",
+    "prices_found": [
+      3100.0,
+      3500.0
+    ],
+    "raw_text": " જીરૂ 3100 3,500",
+    "city": "morbi",
+    "row_index": 10,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.415860",
+    "raw_data": [
+      "",
+      "જીરૂ",
+      "3100",
+      "3,500"
+    ]
+  },
+  {
+    "item_name": "બાજરો",
+    "min_price": 350.0,
+    "max_price": 566.0,
+    "unit": "per kg",
+    "prices_found": [
+      350.0,
+      566.0
+    ],
+    "raw_text": " બાજરો 350 566",
+    "city": "morbi",
+    "row_index": 11,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.415910",
+    "raw_data": [
+      "",
+      "બાજરો",
+      "350",
+      "566"
+    ]
+  },
+  {
+    "item_name": "જુવાર",
+    "min_price": 540.0,
+    "max_price": 550.0,
+    "unit": "per kg",
+    "prices_found": [
+      540.0,
+      550.0
+    ],
+    "raw_text": " જુવાર 540 550",
+    "city": "morbi",
+    "row_index": 12,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.415960",
+    "raw_data": [
+      "",
+      "જુવાર",
+      "540",
+      "550"
+    ]
+  },
+  {
+    "item_name": "ચણા",
+    "min_price": 892.0,
+    "max_price": 1168.0,
+    "unit": "per kg",
+    "prices_found": [
+      892.0,
+      1168.0
+    ],
+    "raw_text": " ચણા 892 1168",
+    "city": "morbi",
+    "row_index": 18,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.416175",
+    "raw_data": [
+      "",
+      "ચણા",
+      "892",
+      "1168"
+    ]
+  },
+  {
+    "item_name": "એરંડા",
+    "min_price": 1242.0,
+    "max_price": 1262.0,
+    "unit": "per kg",
+    "prices_found": [
+      1242.0,
+      1262.0
+    ],
+    "raw_text": " એરંડા 1242 1262",
+    "city": "morbi",
+    "row_index": 20,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.416263",
+    "raw_data": [
+      "",
+      "એરંડા",
+      "1242",
+      "1262"
+    ]
+  },
+  {
+    "item_name": "તલ કાળા",
+    "min_price": 2920.0,
+    "max_price": 3500.0,
+    "unit": "per kg",
+    "prices_found": [
+      2920.0,
+      3500.0
+    ],
+    "raw_text": " તલ કાળા 2920 3500",
+    "city": "morbi",
+    "row_index": 22,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.416359",
+    "raw_data": [
+      "",
+      "તલ કાળા",
+      "2920",
+      "3500"
+    ]
+  },
+  {
+    "item_name": "તુવેર",
+    "min_price": 1101.0,
+    "max_price": 1221.0,
+    "unit": "per kg",
+    "prices_found": [
+      1101.0,
+      1221.0
+    ],
+    "raw_text": " તુવેર 1101 1221",
+    "city": "morbi",
+    "row_index": 27,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.416550",
+    "raw_data": [
+      "",
+      "તુવેર",
+      "1101",
+      "1221"
+    ]
+  },
+  {
+    "item_name": "સીંગદાણા",
+    "min_price": 1196.0,
+    "max_price": 1354.0,
+    "unit": "per kg",
+    "prices_found": [
+      1196.0,
+      1354.0
+    ],
+    "raw_text": " સીંગદાણા 1196 1354",
+    "city": "morbi",
+    "row_index": 43,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:15.417109",
+    "raw_data": [
+      "",
+      "સીંગદાણા",
+      "1196",
+      "1354"
+    ]
+  }
+]

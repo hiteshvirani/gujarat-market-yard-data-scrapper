@@ -1,0 +1,737 @@
+[
+  {
+    "item_name": "તારીખ: 12-8-2025",
+    "min_price": 12.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      12.0,
+      2025.0
+    ],
+    "raw_text": " તારીખ: 12-8-2025  ",
+    "city": "rajkot",
+    "row_index": 1,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.934595",
+    "raw_data": [
+      "",
+      "તારીખ: 12-8-2025",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "20kg",
+    "min_price": 20.0,
+    "max_price": null,
+    "unit": "kg",
+    "prices_found": [
+      20.0
+    ],
+    "raw_text": " 20kg  ",
+    "city": "rajkot",
+    "row_index": 2,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.934668",
+    "raw_data": [
+      "",
+      "20kg",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "નોંધ: જન્માષ્ટમીની 13-8 થી 18-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+    "min_price": 13.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      13.0,
+      18.0,
+      2025.0
+    ],
+    "raw_text": " નોંધ: જન્માષ્ટમીની 13-8 થી 18-8-2025 સુધી યાર્ડમાં રજા રહેશે.  ",
+    "city": "rajkot",
+    "row_index": 4,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.934765",
+    "raw_data": [
+      "",
+      "નોંધ: જન્માષ્ટમીની 13-8 થી 18-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "કપાસ બી.ટી.",
+    "min_price": 1300.0,
+    "max_price": 1660.0,
+    "unit": "per kg",
+    "prices_found": [
+      1300.0,
+      1660.0
+    ],
+    "raw_text": " કપાસ બી.ટી. 1300 1660",
+    "city": "rajkot",
+    "row_index": 6,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.934850",
+    "raw_data": [
+      "",
+      "કપાસ બી.ટી.",
+      "1300",
+      "1660"
+    ]
+  },
+  {
+    "item_name": "ઘઉં લોકવન",
+    "min_price": 522.0,
+    "max_price": 544.0,
+    "unit": "per kg",
+    "prices_found": [
+      522.0,
+      544.0
+    ],
+    "raw_text": " ઘઉં લોકવન 522 544",
+    "city": "rajkot",
+    "row_index": 7,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.934898",
+    "raw_data": [
+      "",
+      "ઘઉં લોકવન",
+      "522",
+      "544"
+    ]
+  },
+  {
+    "item_name": "ઘઉં ટુકડા",
+    "min_price": 518.0,
+    "max_price": 574.0,
+    "unit": "per kg",
+    "prices_found": [
+      518.0,
+      574.0
+    ],
+    "raw_text": " ઘઉં ટુકડા 518 574",
+    "city": "rajkot",
+    "row_index": 8,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.934944",
+    "raw_data": [
+      "",
+      "ઘઉં ટુકડા",
+      "518",
+      "574"
+    ]
+  },
+  {
+    "item_name": "જુવાર સફેદ",
+    "min_price": 550.0,
+    "max_price": 750.0,
+    "unit": "per kg",
+    "prices_found": [
+      550.0,
+      750.0
+    ],
+    "raw_text": " જુવાર સફેદ 550 750",
+    "city": "rajkot",
+    "row_index": 9,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.934990",
+    "raw_data": [
+      "",
+      "જુવાર સફેદ",
+      "550",
+      "750"
+    ]
+  },
+  {
+    "item_name": "બાજરી",
+    "min_price": 291.0,
+    "max_price": 403.0,
+    "unit": "per kg",
+    "prices_found": [
+      291.0,
+      403.0
+    ],
+    "raw_text": " બાજરી 291 403",
+    "city": "rajkot",
+    "row_index": 12,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935104",
+    "raw_data": [
+      "",
+      "બાજરી",
+      "291",
+      "403"
+    ]
+  },
+  {
+    "item_name": "તુવેર",
+    "min_price": 1132.0,
+    "max_price": 1350.0,
+    "unit": "per kg",
+    "prices_found": [
+      1132.0,
+      1350.0
+    ],
+    "raw_text": " તુવેર 1132 1350",
+    "city": "rajkot",
+    "row_index": 14,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935184",
+    "raw_data": [
+      "",
+      "તુવેર",
+      "1132",
+      "1350"
+    ]
+  },
+  {
+    "item_name": "ચણા પીળા",
+    "min_price": 940.0,
+    "max_price": 1192.0,
+    "unit": "per kg",
+    "prices_found": [
+      940.0,
+      1192.0
+    ],
+    "raw_text": " ચણા પીળા 940 1192",
+    "city": "rajkot",
+    "row_index": 15,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935232",
+    "raw_data": [
+      "",
+      "ચણા પીળા",
+      "940",
+      "1192"
+    ]
+  },
+  {
+    "item_name": "ચણા સફેદ",
+    "min_price": 1150.0,
+    "max_price": 1965.0,
+    "unit": "per kg",
+    "prices_found": [
+      1150.0,
+      1965.0
+    ],
+    "raw_text": " ચણા સફેદ 1150 1965",
+    "city": "rajkot",
+    "row_index": 16,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935286",
+    "raw_data": [
+      "",
+      "ચણા સફેદ",
+      "1150",
+      "1965"
+    ]
+  },
+  {
+    "item_name": "અડદ",
+    "min_price": 1200.0,
+    "max_price": 1510.0,
+    "unit": "per kg",
+    "prices_found": [
+      1200.0,
+      1510.0
+    ],
+    "raw_text": " અડદ 1200 1510",
+    "city": "rajkot",
+    "row_index": 18,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935378",
+    "raw_data": [
+      "",
+      "અડદ",
+      "1200",
+      "1510"
+    ]
+  },
+  {
+    "item_name": "વાલ દેશી",
+    "min_price": 700.0,
+    "max_price": 1126.0,
+    "unit": "per kg",
+    "prices_found": [
+      700.0,
+      1126.0
+    ],
+    "raw_text": " વાલ દેશી 700 1126",
+    "city": "rajkot",
+    "row_index": 20,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935460",
+    "raw_data": [
+      "",
+      "વાલ દેશી",
+      "700",
+      "1126"
+    ]
+  },
+  {
+    "item_name": "ચોળી",
+    "min_price": 800.0,
+    "max_price": 1410.0,
+    "unit": "per kg",
+    "prices_found": [
+      800.0,
+      1410.0
+    ],
+    "raw_text": " ચોળી 800 1410",
+    "city": "rajkot",
+    "row_index": 22,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935543",
+    "raw_data": [
+      "",
+      "ચોળી",
+      "800",
+      "1410"
+    ]
+  },
+  {
+    "item_name": "વટાણા",
+    "min_price": 1080.0,
+    "max_price": 2360.0,
+    "unit": "per kg",
+    "prices_found": [
+      1080.0,
+      2360.0
+    ],
+    "raw_text": " વટાણા 1080 2360",
+    "city": "rajkot",
+    "row_index": 24,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935620",
+    "raw_data": [
+      "",
+      "વટાણા",
+      "1080",
+      "2360"
+    ]
+  },
+  {
+    "item_name": "કળથી",
+    "min_price": 550.0,
+    "max_price": 675.0,
+    "unit": "per kg",
+    "prices_found": [
+      550.0,
+      675.0
+    ],
+    "raw_text": " કળથી 550 675",
+    "city": "rajkot",
+    "row_index": 25,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935668",
+    "raw_data": [
+      "",
+      "કળથી",
+      "550",
+      "675"
+    ]
+  },
+  {
+    "item_name": "સીંગદાણા",
+    "min_price": 1250.0,
+    "max_price": 1425.0,
+    "unit": "per kg",
+    "prices_found": [
+      1250.0,
+      1425.0
+    ],
+    "raw_text": " સીંગદાણા 1250 1425",
+    "city": "rajkot",
+    "row_index": 26,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935714",
+    "raw_data": [
+      "",
+      "સીંગદાણા",
+      "1250",
+      "1425"
+    ]
+  },
+  {
+    "item_name": "મગફળી જાડી",
+    "min_price": 920.0,
+    "max_price": 1150.0,
+    "unit": "per kg",
+    "prices_found": [
+      920.0,
+      1150.0
+    ],
+    "raw_text": " મગફળી જાડી 920 1150",
+    "city": "rajkot",
+    "row_index": 27,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935761",
+    "raw_data": [
+      "",
+      "મગફળી જાડી",
+      "920",
+      "1150"
+    ]
+  },
+  {
+    "item_name": "મગફળી જીણી",
+    "min_price": 910.0,
+    "max_price": 1111.0,
+    "unit": "per kg",
+    "prices_found": [
+      910.0,
+      1111.0
+    ],
+    "raw_text": " મગફળી જીણી 910 1111",
+    "city": "rajkot",
+    "row_index": 28,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935809",
+    "raw_data": [
+      "",
+      "મગફળી જીણી",
+      "910",
+      "1111"
+    ]
+  },
+  {
+    "item_name": "તલી",
+    "min_price": 1200.0,
+    "max_price": 1910.0,
+    "unit": "per kg",
+    "prices_found": [
+      1200.0,
+      1910.0
+    ],
+    "raw_text": " તલી 1200 1910",
+    "city": "rajkot",
+    "row_index": 30,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935890",
+    "raw_data": [
+      "",
+      "તલી",
+      "1200",
+      "1910"
+    ]
+  },
+  {
+    "item_name": "એરંડા",
+    "min_price": 1253.0,
+    "max_price": 1297.0,
+    "unit": "per kg",
+    "prices_found": [
+      1253.0,
+      1297.0
+    ],
+    "raw_text": " એરંડા 1253 1297",
+    "city": "rajkot",
+    "row_index": 32,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.935969",
+    "raw_data": [
+      "",
+      "એરંડા",
+      "1253",
+      "1297"
+    ]
+  },
+  {
+    "item_name": "અજમો",
+    "min_price": 1100.0,
+    "max_price": 1976.0,
+    "unit": "per kg",
+    "prices_found": [
+      1100.0,
+      1976.0
+    ],
+    "raw_text": " અજમો 1100 1976",
+    "city": "rajkot",
+    "row_index": 33,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936015",
+    "raw_data": [
+      "",
+      "અજમો",
+      "1100",
+      "1976"
+    ]
+  },
+  {
+    "item_name": "સોયાબીન",
+    "min_price": 700.0,
+    "max_price": 921.0,
+    "unit": "per kg",
+    "prices_found": [
+      700.0,
+      921.0
+    ],
+    "raw_text": " સોયાબીન 700 921",
+    "city": "rajkot",
+    "row_index": 35,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936092",
+    "raw_data": [
+      "",
+      "સોયાબીન",
+      "700",
+      "921"
+    ]
+  },
+  {
+    "item_name": "સીંગફાડા",
+    "min_price": 1050.0,
+    "max_price": 1260.0,
+    "unit": "per kg",
+    "prices_found": [
+      1050.0,
+      1260.0
+    ],
+    "raw_text": " સીંગફાડા 1050 1260",
+    "city": "rajkot",
+    "row_index": 36,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936139",
+    "raw_data": [
+      "",
+      "સીંગફાડા",
+      "1050",
+      "1260"
+    ]
+  },
+  {
+    "item_name": "કાળા તલ",
+    "min_price": 2700.0,
+    "max_price": 3963.0,
+    "unit": "per kg",
+    "prices_found": [
+      2700.0,
+      3963.0
+    ],
+    "raw_text": " કાળા તલ 2700 3963",
+    "city": "rajkot",
+    "row_index": 37,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936188",
+    "raw_data": [
+      "",
+      "કાળા તલ",
+      "2700",
+      "3963"
+    ]
+  },
+  {
+    "item_name": "લસણ",
+    "min_price": 500.0,
+    "max_price": 950.0,
+    "unit": "per kg",
+    "prices_found": [
+      500.0,
+      950.0
+    ],
+    "raw_text": " લસણ 500 950",
+    "city": "rajkot",
+    "row_index": 38,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936234",
+    "raw_data": [
+      "",
+      "લસણ",
+      "500",
+      "950"
+    ]
+  },
+  {
+    "item_name": "ધાણા",
+    "min_price": 1220.0,
+    "max_price": 1460.0,
+    "unit": "per kg",
+    "prices_found": [
+      1220.0,
+      1460.0
+    ],
+    "raw_text": " ધાણા 1220 1460",
+    "city": "rajkot",
+    "row_index": 40,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936312",
+    "raw_data": [
+      "",
+      "ધાણા",
+      "1220",
+      "1460"
+    ]
+  },
+  {
+    "item_name": "ધાણી",
+    "min_price": 1280.0,
+    "max_price": 1501.0,
+    "unit": "per kg",
+    "prices_found": [
+      1280.0,
+      1501.0
+    ],
+    "raw_text": " ધાણી 1280 1501",
+    "city": "rajkot",
+    "row_index": 42,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936399",
+    "raw_data": [
+      "",
+      "ધાણી",
+      "1280",
+      "1501"
+    ]
+  },
+  {
+    "item_name": "વરીયાળી",
+    "min_price": 970.0,
+    "max_price": 1370.0,
+    "unit": "per kg",
+    "prices_found": [
+      970.0,
+      1370.0
+    ],
+    "raw_text": " વરીયાળી 970 1370",
+    "city": "rajkot",
+    "row_index": 43,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936444",
+    "raw_data": [
+      "",
+      "વરીયાળી",
+      "970",
+      "1370"
+    ]
+  },
+  {
+    "item_name": "જીરૂ",
+    "min_price": 3300.0,
+    "max_price": 3636.0,
+    "unit": "per kg",
+    "prices_found": [
+      3300.0,
+      3636.0
+    ],
+    "raw_text": " જીરૂ 3,300 3,636",
+    "city": "rajkot",
+    "row_index": 44,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936492",
+    "raw_data": [
+      "",
+      "જીરૂ",
+      "3,300",
+      "3,636"
+    ]
+  },
+  {
+    "item_name": "રાય",
+    "min_price": 1250.0,
+    "max_price": 1590.0,
+    "unit": "per kg",
+    "prices_found": [
+      1250.0,
+      1590.0
+    ],
+    "raw_text": " રાય 1250 1,590",
+    "city": "rajkot",
+    "row_index": 45,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936538",
+    "raw_data": [
+      "",
+      "રાય",
+      "1250",
+      "1,590"
+    ]
+  },
+  {
+    "item_name": "મેથી",
+    "min_price": 810.0,
+    "max_price": 1270.0,
+    "unit": "per kg",
+    "prices_found": [
+      810.0,
+      1270.0
+    ],
+    "raw_text": " મેથી 810 1270",
+    "city": "rajkot",
+    "row_index": 46,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936584",
+    "raw_data": [
+      "",
+      "મેથી",
+      "810",
+      "1270"
+    ]
+  },
+  {
+    "item_name": "રાયડો",
+    "min_price": 1150.0,
+    "max_price": 1280.0,
+    "unit": "per kg",
+    "prices_found": [
+      1150.0,
+      1280.0
+    ],
+    "raw_text": " રાયડો 1150 1280",
+    "city": "rajkot",
+    "row_index": 50,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936723",
+    "raw_data": [
+      "",
+      "રાયડો",
+      "1150",
+      "1280"
+    ]
+  },
+  {
+    "item_name": "રજકાનું બી",
+    "min_price": 5575.0,
+    "max_price": 6375.0,
+    "unit": "per kg",
+    "prices_found": [
+      5575.0,
+      6375.0
+    ],
+    "raw_text": " રજકાનું બી 5575 6375",
+    "city": "rajkot",
+    "row_index": 51,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936769",
+    "raw_data": [
+      "",
+      "રજકાનું બી",
+      "5575",
+      "6375"
+    ]
+  },
+  {
+    "item_name": "રાજમા",
+    "min_price": 1060.0,
+    "max_price": 2100.0,
+    "unit": "per kg",
+    "prices_found": [
+      1060.0,
+      2100.0
+    ],
+    "raw_text": " રાજમા 1060 2100",
+    "city": "rajkot",
+    "row_index": 53,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:11.936846",
+    "raw_data": [
+      "",
+      "રાજમા",
+      "1060",
+      "2100"
+    ]
+  }
+]

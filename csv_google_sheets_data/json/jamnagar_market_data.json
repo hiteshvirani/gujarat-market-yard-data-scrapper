@@ -1,0 +1,464 @@
+[
+  {
+    "item_name": "તારીખ: 12-8-2025",
+    "min_price": 12.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      12.0,
+      2025.0
+    ],
+    "raw_text": " તારીખ: 12-8-2025  ",
+    "city": "jamnagar",
+    "row_index": 1,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.531430",
+    "raw_data": [
+      "",
+      "તારીખ: 12-8-2025",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "20kg",
+    "min_price": 20.0,
+    "max_price": null,
+    "unit": "kg",
+    "prices_found": [
+      20.0
+    ],
+    "raw_text": " 20kg  ",
+    "city": "jamnagar",
+    "row_index": 2,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.531569",
+    "raw_data": [
+      "",
+      "20kg",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "નોંધ: જન્માષ્ટમીની 13-8 થી 19-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+    "min_price": 13.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      13.0,
+      19.0,
+      2025.0
+    ],
+    "raw_text": " નોંધ: જન્માષ્ટમીની 13-8 થી 19-8-2025 સુધી યાર્ડમાં રજા રહેશે.  ",
+    "city": "jamnagar",
+    "row_index": 4,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.531807",
+    "raw_data": [
+      "",
+      "નોંધ: જન્માષ્ટમીની 13-8 થી 19-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "જુવાર",
+    "min_price": 520.0,
+    "max_price": 740.0,
+    "unit": "per kg",
+    "prices_found": [
+      520.0,
+      740.0
+    ],
+    "raw_text": " જુવાર 520 740",
+    "city": "jamnagar",
+    "row_index": 6,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.532019",
+    "raw_data": [
+      "",
+      "જુવાર",
+      "520",
+      "740"
+    ]
+  },
+  {
+    "item_name": "બાજરો",
+    "min_price": 280.0,
+    "max_price": 535.0,
+    "unit": "per kg",
+    "prices_found": [
+      280.0,
+      535.0
+    ],
+    "raw_text": " બાજરો 280 535",
+    "city": "jamnagar",
+    "row_index": 7,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.532136",
+    "raw_data": [
+      "",
+      "બાજરો",
+      "280",
+      "535"
+    ]
+  },
+  {
+    "item_name": "ઘઉં",
+    "min_price": 491.0,
+    "max_price": 547.0,
+    "unit": "per kg",
+    "prices_found": [
+      491.0,
+      547.0
+    ],
+    "raw_text": " ઘઉં  491 547",
+    "city": "jamnagar",
+    "row_index": 8,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.532275",
+    "raw_data": [
+      "",
+      "ઘઉં ",
+      "491",
+      "547"
+    ]
+  },
+  {
+    "item_name": "ચોળી",
+    "min_price": 1105.0,
+    "max_price": 1380.0,
+    "unit": "per kg",
+    "prices_found": [
+      1105.0,
+      1380.0
+    ],
+    "raw_text": " ચોળી 1105 1380",
+    "city": "jamnagar",
+    "row_index": 13,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.532735",
+    "raw_data": [
+      "",
+      "ચોળી",
+      "1105",
+      "1380"
+    ]
+  },
+  {
+    "item_name": "વાલ",
+    "min_price": 700.0,
+    "max_price": 1030.0,
+    "unit": "per kg",
+    "prices_found": [
+      700.0,
+      1030.0
+    ],
+    "raw_text": " વાલ 700 1030",
+    "city": "jamnagar",
+    "row_index": 14,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.532849",
+    "raw_data": [
+      "",
+      "વાલ",
+      "700",
+      "1030"
+    ]
+  },
+  {
+    "item_name": "ચણા",
+    "min_price": 1100.0,
+    "max_price": 1201.0,
+    "unit": "per kg",
+    "prices_found": [
+      1100.0,
+      1201.0
+    ],
+    "raw_text": " ચણા 1100 1201",
+    "city": "jamnagar",
+    "row_index": 17,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.533134",
+    "raw_data": [
+      "",
+      "ચણા",
+      "1100",
+      "1201"
+    ]
+  },
+  {
+    "item_name": "ચણા સફેદ",
+    "min_price": 1100.0,
+    "max_price": 1855.0,
+    "unit": "per kg",
+    "prices_found": [
+      1100.0,
+      1855.0
+    ],
+    "raw_text": " ચણા સફેદ 1100 1855",
+    "city": "jamnagar",
+    "row_index": 19,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.533327",
+    "raw_data": [
+      "",
+      "ચણા સફેદ",
+      "1100",
+      "1855"
+    ]
+  },
+  {
+    "item_name": "મગફળી જીણી",
+    "min_price": 650.0,
+    "max_price": 975.0,
+    "unit": "per kg",
+    "prices_found": [
+      650.0,
+      975.0
+    ],
+    "raw_text": " મગફળી જીણી 650 975",
+    "city": "jamnagar",
+    "row_index": 20,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.533445",
+    "raw_data": [
+      "",
+      "મગફળી જીણી",
+      "650",
+      "975"
+    ]
+  },
+  {
+    "item_name": "એરંડા",
+    "min_price": 1100.0,
+    "max_price": 1181.0,
+    "unit": "per kg",
+    "prices_found": [
+      1100.0,
+      1181.0
+    ],
+    "raw_text": " એરંડા 1100 1181",
+    "city": "jamnagar",
+    "row_index": 22,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.533639",
+    "raw_data": [
+      "",
+      "એરંડા",
+      "1100",
+      "1181"
+    ]
+  },
+  {
+    "item_name": "રાયડો",
+    "min_price": 1100.0,
+    "max_price": 1273.0,
+    "unit": "per kg",
+    "prices_found": [
+      1100.0,
+      1273.0
+    ],
+    "raw_text": " રાયડો 1100 1273",
+    "city": "jamnagar",
+    "row_index": 25,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.533918",
+    "raw_data": [
+      "",
+      "રાયડો",
+      "1100",
+      "1273"
+    ]
+  },
+  {
+    "item_name": "રાઈ",
+    "min_price": 1200.0,
+    "max_price": 1515.0,
+    "unit": "per kg",
+    "prices_found": [
+      1200.0,
+      1515.0
+    ],
+    "raw_text": " રાઈ 1200 1515",
+    "city": "jamnagar",
+    "row_index": 26,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.534029",
+    "raw_data": [
+      "",
+      "રાઈ",
+      "1200",
+      "1515"
+    ]
+  },
+  {
+    "item_name": "લસણ",
+    "min_price": 450.0,
+    "max_price": 900.0,
+    "unit": "per kg",
+    "prices_found": [
+      450.0,
+      900.0
+    ],
+    "raw_text": " લસણ  450 900",
+    "city": "jamnagar",
+    "row_index": 27,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.534137",
+    "raw_data": [
+      "",
+      "લસણ ",
+      "450",
+      "900"
+    ]
+  },
+  {
+    "item_name": "કપાસ",
+    "min_price": 1000.0,
+    "max_price": 1450.0,
+    "unit": "per kg",
+    "prices_found": [
+      1000.0,
+      1450.0
+    ],
+    "raw_text": " કપાસ 1000 1450",
+    "city": "jamnagar",
+    "row_index": 28,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.534248",
+    "raw_data": [
+      "",
+      "કપાસ",
+      "1000",
+      "1450"
+    ]
+  },
+  {
+    "item_name": "જીરૂ",
+    "min_price": 2200.0,
+    "max_price": 3590.0,
+    "unit": "per kg",
+    "prices_found": [
+      2200.0,
+      3590.0
+    ],
+    "raw_text": " જીરૂ 2,200 3,590",
+    "city": "jamnagar",
+    "row_index": 30,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.534448",
+    "raw_data": [
+      "",
+      "જીરૂ",
+      "2,200",
+      "3,590"
+    ]
+  },
+  {
+    "item_name": "અજમો",
+    "min_price": 970.0,
+    "max_price": 2530.0,
+    "unit": "per kg",
+    "prices_found": [
+      970.0,
+      2530.0
+    ],
+    "raw_text": " અજમો 970 2530",
+    "city": "jamnagar",
+    "row_index": 32,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.534641",
+    "raw_data": [
+      "",
+      "અજમો",
+      "970",
+      "2530"
+    ]
+  },
+  {
+    "item_name": "ડુંગળી સૂકી",
+    "min_price": 50.0,
+    "max_price": 310.0,
+    "unit": "per kg",
+    "prices_found": [
+      50.0,
+      310.0
+    ],
+    "raw_text": " ડુંગળી સૂકી 50 310",
+    "city": "jamnagar",
+    "row_index": 38,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.535136",
+    "raw_data": [
+      "",
+      "ડુંગળી સૂકી",
+      "50",
+      "310"
+    ]
+  },
+  {
+    "item_name": "ડુંગળી નાસિક",
+    "min_price": 250.0,
+    "max_price": 425.0,
+    "unit": "per kg",
+    "prices_found": [
+      250.0,
+      425.0
+    ],
+    "raw_text": " ડુંગળી નાસિક  250 425",
+    "city": "jamnagar",
+    "row_index": 39,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.535242",
+    "raw_data": [
+      "",
+      "ડુંગળી નાસિક ",
+      "250",
+      "425"
+    ]
+  },
+  {
+    "item_name": "સીંગદાણા",
+    "min_price": 1250.0,
+    "max_price": 1400.0,
+    "unit": "per kg",
+    "prices_found": [
+      1250.0,
+      1400.0
+    ],
+    "raw_text": " સીંગદાણા 1250 1400",
+    "city": "jamnagar",
+    "row_index": 42,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.535509",
+    "raw_data": [
+      "",
+      "સીંગદાણા",
+      "1250",
+      "1400"
+    ]
+  },
+  {
+    "item_name": "સોયાબીન",
+    "min_price": 700.0,
+    "max_price": 915.0,
+    "unit": "per kg",
+    "prices_found": [
+      700.0,
+      915.0
+    ],
+    "raw_text": " સોયાબીન 700 915",
+    "city": "jamnagar",
+    "row_index": 44,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:18.535688",
+    "raw_data": [
+      "",
+      "સોયાબીન",
+      "700",
+      "915"
+    ]
+  }
+]

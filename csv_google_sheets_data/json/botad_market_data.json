@@ -1,0 +1,296 @@
+[
+  {
+    "item_name": "તારીખ: 18-8-2025",
+    "min_price": 18.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      18.0,
+      2025.0
+    ],
+    "raw_text": " તારીખ: 18-8-2025  ",
+    "city": "botad",
+    "row_index": 1,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.742962",
+    "raw_data": [
+      "",
+      "તારીખ: 18-8-2025",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "20kg",
+    "min_price": 20.0,
+    "max_price": null,
+    "unit": "kg",
+    "prices_found": [
+      20.0
+    ],
+    "raw_text": " 20kg  ",
+    "city": "botad",
+    "row_index": 2,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.743132",
+    "raw_data": [
+      "",
+      "20kg",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "નોંધ: જન્માષ્ટમીની 15-8 થી 17-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+    "min_price": 15.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      15.0,
+      17.0,
+      2025.0
+    ],
+    "raw_text": " નોંધ: જન્માષ્ટમીની 15-8 થી 17-8-2025 સુધી યાર્ડમાં રજા રહેશે.  ",
+    "city": "botad",
+    "row_index": 4,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.743393",
+    "raw_data": [
+      "",
+      "નોંધ: જન્માષ્ટમીની 15-8 થી 17-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "ઘઉં",
+    "min_price": 497.0,
+    "max_price": 547.0,
+    "unit": "per kg",
+    "prices_found": [
+      497.0,
+      547.0
+    ],
+    "raw_text": " ઘઉં  497 547",
+    "city": "botad",
+    "row_index": 6,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.743610",
+    "raw_data": [
+      "",
+      "ઘઉં ",
+      "497",
+      "547"
+    ]
+  },
+  {
+    "item_name": "બાજરો",
+    "min_price": 305.0,
+    "max_price": 385.0,
+    "unit": "per kg",
+    "prices_found": [
+      305.0,
+      385.0
+    ],
+    "raw_text": " બાજરો 305 385",
+    "city": "botad",
+    "row_index": 7,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.743728",
+    "raw_data": [
+      "",
+      "બાજરો",
+      "305",
+      "385"
+    ]
+  },
+  {
+    "item_name": "જુવાર",
+    "min_price": 658.0,
+    "max_price": 734.0,
+    "unit": "per kg",
+    "prices_found": [
+      658.0,
+      734.0
+    ],
+    "raw_text": " જુવાર 658 734",
+    "city": "botad",
+    "row_index": 8,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.743844",
+    "raw_data": [
+      "",
+      "જુવાર",
+      "658",
+      "734"
+    ]
+  },
+  {
+    "item_name": "કપાસ",
+    "min_price": 1631.0,
+    "max_price": null,
+    "unit": "per kg",
+    "prices_found": [
+      1631.0,
+      1631.0
+    ],
+    "raw_text": " કપાસ 1631 1631",
+    "city": "botad",
+    "row_index": 10,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.744046",
+    "raw_data": [
+      "",
+      "કપાસ",
+      "1631",
+      "1631"
+    ]
+  },
+  {
+    "item_name": "તલ (સફેદ)",
+    "min_price": 1650.0,
+    "max_price": 1910.0,
+    "unit": "per kg",
+    "prices_found": [
+      1650.0,
+      1910.0
+    ],
+    "raw_text": " તલ (સફેદ) 1650 1910",
+    "city": "botad",
+    "row_index": 11,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.744158",
+    "raw_data": [
+      "",
+      "તલ (સફેદ)",
+      "1650",
+      "1910"
+    ]
+  },
+  {
+    "item_name": "કાળા તલ",
+    "min_price": 3095.0,
+    "max_price": null,
+    "unit": "per kg",
+    "prices_found": [
+      3095.0,
+      3095.0
+    ],
+    "raw_text": " કાળા તલ 3095 3095",
+    "city": "botad",
+    "row_index": 12,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.744267",
+    "raw_data": [
+      "",
+      "કાળા તલ",
+      "3095",
+      "3095"
+    ]
+  },
+  {
+    "item_name": "જીરું",
+    "min_price": 2500.0,
+    "max_price": 3580.0,
+    "unit": "per kg",
+    "prices_found": [
+      2500.0,
+      3580.0
+    ],
+    "raw_text": " જીરું  2,500 3,580",
+    "city": "botad",
+    "row_index": 13,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.744386",
+    "raw_data": [
+      "",
+      "જીરું ",
+      "2,500",
+      "3,580"
+    ]
+  },
+  {
+    "item_name": "ચણા",
+    "min_price": 984.0,
+    "max_price": 1160.0,
+    "unit": "per kg",
+    "prices_found": [
+      984.0,
+      1160.0
+    ],
+    "raw_text": " ચણા 984 1160",
+    "city": "botad",
+    "row_index": 14,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.744496",
+    "raw_data": [
+      "",
+      "ચણા",
+      "984",
+      "1160"
+    ]
+  },
+  {
+    "item_name": "તુવેર",
+    "min_price": 765.0,
+    "max_price": 953.0,
+    "unit": "per kg",
+    "prices_found": [
+      765.0,
+      953.0
+    ],
+    "raw_text": " તુવેર  765 953",
+    "city": "botad",
+    "row_index": 20,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.744971",
+    "raw_data": [
+      "",
+      "તુવેર ",
+      "765",
+      "953"
+    ]
+  },
+  {
+    "item_name": "રાઈ",
+    "min_price": 1465.0,
+    "max_price": 1513.0,
+    "unit": "per kg",
+    "prices_found": [
+      1465.0,
+      1513.0
+    ],
+    "raw_text": " રાઈ 1465 1513",
+    "city": "botad",
+    "row_index": 23,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.745234",
+    "raw_data": [
+      "",
+      "રાઈ",
+      "1465",
+      "1513"
+    ]
+  },
+  {
+    "item_name": "વરિયાળી",
+    "min_price": 1245.0,
+    "max_price": 1445.0,
+    "unit": "per kg",
+    "prices_found": [
+      1245.0,
+      1445.0
+    ],
+    "raw_text": " વરિયાળી 1245 1445",
+    "city": "botad",
+    "row_index": 25,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:03.745428",
+    "raw_data": [
+      "",
+      "વરિયાળી",
+      "1245",
+      "1445"
+    ]
+  }
+]

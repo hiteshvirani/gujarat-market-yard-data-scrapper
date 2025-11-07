@@ -1,0 +1,379 @@
+[
+  {
+    "item_name": "તારીખ: 13-8-2025",
+    "min_price": 13.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      13.0,
+      2025.0
+    ],
+    "raw_text": " તારીખ: 13-8-2025  ",
+    "city": "junagadh",
+    "row_index": 1,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.857244",
+    "raw_data": [
+      "",
+      "તારીખ: 13-8-2025",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "20kg",
+    "min_price": 20.0,
+    "max_price": null,
+    "unit": "kg",
+    "prices_found": [
+      20.0
+    ],
+    "raw_text": " 20kg  ",
+    "city": "junagadh",
+    "row_index": 2,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.857384",
+    "raw_data": [
+      "",
+      "20kg",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "નોંધ: જન્માષ્ટમીની 14-8 થી 19-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+    "min_price": 14.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      14.0,
+      19.0,
+      2025.0
+    ],
+    "raw_text": " નોંધ: જન્માષ્ટમીની 14-8 થી 19-8-2025 સુધી યાર્ડમાં રજા રહેશે.  ",
+    "city": "junagadh",
+    "row_index": 4,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.857621",
+    "raw_data": [
+      "",
+      "નોંધ: જન્માષ્ટમીની 14-8 થી 19-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "ઘઉં",
+    "min_price": 500.0,
+    "max_price": 541.0,
+    "unit": "per kg",
+    "prices_found": [
+      500.0,
+      541.0
+    ],
+    "raw_text": " ઘઉં 500 541",
+    "city": "junagadh",
+    "row_index": 7,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.858069",
+    "raw_data": [
+      "",
+      "ઘઉં",
+      "500",
+      "541"
+    ]
+  },
+  {
+    "item_name": "ઘઉં ટુકડા",
+    "min_price": 500.0,
+    "max_price": 535.0,
+    "unit": "per kg",
+    "prices_found": [
+      500.0,
+      535.0
+    ],
+    "raw_text": " ઘઉં ટુકડા 500 535",
+    "city": "junagadh",
+    "row_index": 8,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.858237",
+    "raw_data": [
+      "",
+      "ઘઉં ટુકડા",
+      "500",
+      "535"
+    ]
+  },
+  {
+    "item_name": "બાજરો",
+    "min_price": 300.0,
+    "max_price": 339.0,
+    "unit": "per kg",
+    "prices_found": [
+      300.0,
+      339.0
+    ],
+    "raw_text": " બાજરો 300 339",
+    "city": "junagadh",
+    "row_index": 9,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.858412",
+    "raw_data": [
+      "",
+      "બાજરો",
+      "300",
+      "339"
+    ]
+  },
+  {
+    "item_name": "ચણા",
+    "min_price": 1000.0,
+    "max_price": 1171.0,
+    "unit": "per kg",
+    "prices_found": [
+      1000.0,
+      1171.0
+    ],
+    "raw_text": " ચણા 1000 1171",
+    "city": "junagadh",
+    "row_index": 12,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.858778",
+    "raw_data": [
+      "",
+      "ચણા",
+      "1000",
+      "1171"
+    ]
+  },
+  {
+    "item_name": "ચણા સફેદ",
+    "min_price": 1100.0,
+    "max_price": 1170.0,
+    "unit": "per kg",
+    "prices_found": [
+      1100.0,
+      1170.0
+    ],
+    "raw_text": " ચણા સફેદ 1100 1170",
+    "city": "junagadh",
+    "row_index": 13,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.858939",
+    "raw_data": [
+      "",
+      "ચણા સફેદ",
+      "1100",
+      "1170"
+    ]
+  },
+  {
+    "item_name": "તુવેર",
+    "min_price": 1000.0,
+    "max_price": 1332.0,
+    "unit": "per kg",
+    "prices_found": [
+      1000.0,
+      1332.0
+    ],
+    "raw_text": " તુવેર  1000 1332",
+    "city": "junagadh",
+    "row_index": 15,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.859215",
+    "raw_data": [
+      "",
+      "તુવેર ",
+      "1000",
+      "1332"
+    ]
+  },
+  {
+    "item_name": "મગફળી જાડી",
+    "min_price": 750.0,
+    "max_price": 994.0,
+    "unit": "per kg",
+    "prices_found": [
+      750.0,
+      994.0
+    ],
+    "raw_text": " મગફળી જાડી 750 994",
+    "city": "junagadh",
+    "row_index": 18,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.859584",
+    "raw_data": [
+      "",
+      "મગફળી જાડી",
+      "750",
+      "994"
+    ]
+  },
+  {
+    "item_name": "મગફળી ૬૬નં.",
+    "min_price": 66.0,
+    "max_price": null,
+    "unit": "per kg",
+    "prices_found": [
+      66.0
+    ],
+    "raw_text": " મગફળી ૬૬નં.  ",
+    "city": "junagadh",
+    "row_index": 19,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.859695",
+    "raw_data": [
+      "",
+      "મગફળી ૬૬નં.",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "સીંગફાડા",
+    "min_price": 1000.0,
+    "max_price": 1220.0,
+    "unit": "per kg",
+    "prices_found": [
+      1000.0,
+      1220.0
+    ],
+    "raw_text": " સીંગફાડા 1000 1220",
+    "city": "junagadh",
+    "row_index": 20,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.859809",
+    "raw_data": [
+      "",
+      "સીંગફાડા",
+      "1000",
+      "1220"
+    ]
+  },
+  {
+    "item_name": "તલ કાળા",
+    "min_price": 3000.0,
+    "max_price": 3600.0,
+    "unit": "per kg",
+    "prices_found": [
+      3000.0,
+      3600.0
+    ],
+    "raw_text": " તલ કાળા 3000 3600",
+    "city": "junagadh",
+    "row_index": 23,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.860089",
+    "raw_data": [
+      "",
+      "તલ કાળા",
+      "3000",
+      "3600"
+    ]
+  },
+  {
+    "item_name": "જીરૂ",
+    "min_price": 3000.0,
+    "max_price": 3480.0,
+    "unit": "per kg",
+    "prices_found": [
+      3000.0,
+      3480.0
+    ],
+    "raw_text": " જીરૂ 3,000 3,480",
+    "city": "junagadh",
+    "row_index": 24,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.860207",
+    "raw_data": [
+      "",
+      "જીરૂ",
+      "3,000",
+      "3,480"
+    ]
+  },
+  {
+    "item_name": "ધાણા",
+    "min_price": 1300.0,
+    "max_price": 1500.0,
+    "unit": "per kg",
+    "prices_found": [
+      1300.0,
+      1500.0
+    ],
+    "raw_text": " ધાણા 1300 1500",
+    "city": "junagadh",
+    "row_index": 25,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.860318",
+    "raw_data": [
+      "",
+      "ધાણા",
+      "1300",
+      "1500"
+    ]
+  },
+  {
+    "item_name": "સીંગદાણા જાડા",
+    "min_price": 1250.0,
+    "max_price": 1360.0,
+    "unit": "per kg",
+    "prices_found": [
+      1250.0,
+      1360.0
+    ],
+    "raw_text": " સીંગદાણા જાડા 1250 1360",
+    "city": "junagadh",
+    "row_index": 33,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.860959",
+    "raw_data": [
+      "",
+      "સીંગદાણા જાડા",
+      "1250",
+      "1360"
+    ]
+  },
+  {
+    "item_name": "સોયાબીન",
+    "min_price": 850.0,
+    "max_price": 938.0,
+    "unit": "per kg",
+    "prices_found": [
+      850.0,
+      938.0
+    ],
+    "raw_text": " સોયાબીન 850 938",
+    "city": "junagadh",
+    "row_index": 34,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.861065",
+    "raw_data": [
+      "",
+      "સોયાબીન",
+      "850",
+      "938"
+    ]
+  },
+  {
+    "item_name": "મેથી",
+    "min_price": 700.0,
+    "max_price": 902.0,
+    "unit": "per kg",
+    "prices_found": [
+      700.0,
+      902.0
+    ],
+    "raw_text": " મેથી 700 902",
+    "city": "junagadh",
+    "row_index": 38,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:20.861408",
+    "raw_data": [
+      "",
+      "મેથી",
+      "700",
+      "902"
+    ]
+  }
+]

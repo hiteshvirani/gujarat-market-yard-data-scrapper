@@ -1,0 +1,10 @@
+{
+  "generation_timestamp": "2025-08-18T17:25:41.010758",
+  "data_extraction_summary": {
+    "total_records_extracted": 208,
+    "unique_products": 83,
+    "cities_covered": 15,
+    "categories_identified": 7
+  },
+  "data_quality": {
+    "records_with_min_price": 

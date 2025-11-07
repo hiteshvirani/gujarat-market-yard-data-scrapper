@@ -1,0 +1,48 @@
+city,item_name,min_price,max_price,unit
+amreli,શિંગ દાણા,1000.0,1266.0,per kg
+amreli,બાજરો,300.0,340.0,per kg
+amreli,જુવાર,560.0,591.0,per kg
+amreli,ઘઉં ટુકડા,425.0,580.0,per kg
+amreli,ઘઉં લોકવન,511.0,578.0,per kg
+botad,ઘઉં,497.0,547.0,per kg
+botad,બાજરો,305.0,385.0,per kg
+botad,જુવાર,658.0,734.0,per kg
+kodinar,બાજરો,380.0,570.0,per kg
+kodinar,ઘઉં,500.0,552.0,per kg
+kodinar,જુવાર,611.0,798.0,per kg
+bhavnagar,ઘઉં,527.0,557.0,per kg
+bhavnagar,બાજરો,300.0,547.0,per kg
+bhavnagar,જુવાર,441.0,,per kg
+rajkot,ઘઉં લોકવન,522.0,544.0,per kg
+rajkot,ઘઉં ટુકડા,518.0,574.0,per kg
+rajkot,જુવાર સફેદ,550.0,750.0,per kg
+rajkot,બાજરી,291.0,403.0,per kg
+rajkot,સીંગદાણા,1250.0,1425.0,per kg
+morbi,ઘઉં,506.0,546.0,per kg
+morbi,બાજરો,350.0,566.0,per kg
+morbi,જુવાર,540.0,550.0,per kg
+morbi,સીંગદાણા,1196.0,1354.0,per kg
+jamnagar,જુવાર,520.0,740.0,per kg
+jamnagar,બાજરો,280.0,535.0,per kg
+jamnagar,ઘઉં,491.0,547.0,per kg
+jamnagar,સીંગદાણા,1250.0,1400.0,per kg
+junagadh,ઘઉં,500.0,541.0,per kg
+junagadh,ઘઉં ટુકડા,500.0,535.0,per kg
+junagadh,બાજરો,300.0,339.0,per kg
+junagadh,સીંગદાણા જાડા,1250.0,1360.0,per kg
+babra,ઘઉં,480.0,500.0,per kg
+jamjodhpur,ઘઉં,460.0,541.0,per kg
+jamjodhpur,બાજરો,261.0,381.0,per kg
+jamjodhpur,જુવાર,201.0,351.0,per kg
+jamjodhpur,સીંગદાણા,1001.0,1311.0,per kg
+himatnagar,ઘઉં,545.0,569.0,per kg
+himatnagar,બાજરો,371.0,495.0,per kg
+himatnagar,મકાઈ,450.0,472.0,per kg
+visnagar,ઘઉં,507.0,537.0,per kg
+visnagar,જુવાર,300.0,1325.0,per kg
+visnagar,બાજરો,350.0,495.0,per kg
+deesa,ઘઉં,510.0,554.0,per kg
+deesa,બાજરો,321.0,582.0,per kg
+gondal,ઘઉં,536.0,578.0,per kg
+gondal,ઘઉં ટુકડા,538.0,612.0,per kg
+gondal,સીંગદાણા,1201.0,1381.0,per kg

@@ -1,0 +1,53 @@
+2025-08-18 17:24:58,685 - INFO - Starting Gujarat Market Data CSV Extraction
+2025-08-18 17:24:58,685 - INFO - Starting CSV extraction for 15 cities
+2025-08-18 17:24:58,687 - INFO - Extracting CSV data for amreli from https://docs.google.com/spreadsheets/d/e/2PACX-1vSD65cYl_TWXHjhNciv8kBZdhpKSyl3jw2Ytbs4ZIHU8yac3SER5eyqV_WdBP3GoPbGvae0RVZprlpg/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:00,364 - INFO - CSV shape for amreli: (58, 4)
+2025-08-18 17:25:00,370 - INFO - Extracted 26 price entries for amreli
+2025-08-18 17:25:01,374 - INFO - Extracting CSV data for botad from https://docs.google.com/spreadsheets/d/e/2PACX-1vTMBP5210dJxe_cBObh51LATQ3_01GdxsVV63uzQHCsDCWB4iCnP3-eJ8G87JAGhrFu4slOlqwVMbF1/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:03,742 - INFO - CSV shape for botad: (26, 4)
+2025-08-18 17:25:03,745 - INFO - Extracted 14 price entries for botad
+2025-08-18 17:25:04,748 - INFO - Extracting CSV data for kodinar from https://docs.google.com/spreadsheets/d/e/2PACX-1vTCoL7dUyfnEnqmxntKY5mAqmkl0CtAJ4C9mYBVke9AbgHZRviY9GB5qNmPJTvPYvz863CaeX4c7G61/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:06,520 - INFO - CSV shape for kodinar: (38, 4)
+2025-08-18 17:25:06,525 - INFO - Extracted 14 price entries for kodinar
+2025-08-18 17:25:07,528 - INFO - Extracting CSV data for bhavnagar from https://docs.google.com/spreadsheets/d/e/2PACX-1vSBbLheaCYQ-3WEtGrQfkPrD5nkGDgUg34ebosL0Mq4Sm5whJHpQn2cq7Wilov0D0AKw0aS4NCdDq-N/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:09,186 - INFO - CSV shape for bhavnagar: (64, 4)
+2025-08-18 17:25:09,192 - INFO - Extracted 12 price entries for bhavnagar
+2025-08-18 17:25:10,195 - INFO - Extracting CSV data for rajkot from https://docs.google.com/spreadsheets/d/e/2PACX-1vSQc4xjgRVIDZjrC1t36esDPzVhnc3T-PniLYMFfbJXyAXCbml5dMFyM7m_sPonYGu1b99EZRQiolUx/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:11,933 - INFO - CSV shape for rajkot: (54, 4)
+2025-08-18 17:25:11,936 - INFO - Extracted 35 price entries for rajkot
+2025-08-18 17:25:12,939 - INFO - Extracting CSV data for morbi from https://docs.google.com/spreadsheets/d/e/2PACX-1vRmM_sIN6pIi9Dp7bKzFlvZ8lJAFn9I_l1p3qUR576VLkb7kNU4-YMWjklK2v-A70pCoO5YhZqmKZTb/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:15,415 - INFO - CSV shape for morbi: (44, 4)
+2025-08-18 17:25:15,417 - INFO - Extracted 13 price entries for morbi
+2025-08-18 17:25:16,419 - INFO - Extracting CSV data for jamnagar from https://docs.google.com/spreadsheets/d/e/2PACX-1vT1_KFuPmhUo4iAFJgEOmEMI386cKUB6DNqqf-wuysVSuaoKZvDt03SpPphb_AhctUwgbmW5pFlLDGP/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:18,530 - INFO - CSV shape for jamnagar: (49, 4)
+2025-08-18 17:25:18,536 - INFO - Extracted 22 price entries for jamnagar
+2025-08-18 17:25:19,539 - INFO - Extracting CSV data for junagadh from https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5guXfPMd4cgsWv3FQ0_CuiisiyMR8TfRD2cUOgcKjX71mcY123OGw7ivsbPD0fXx6x_awIZee55ud/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:20,856 - INFO - CSV shape for junagadh: (57, 4)
+2025-08-18 17:25:20,862 - INFO - Extracted 18 price entries for junagadh
+2025-08-18 17:25:21,866 - INFO - Extracting CSV data for babra from https://docs.google.com/spreadsheets/d/e/2PACX-1vSDmMhvXDTjTMuvdFaYtSMHA3N5jB9w_SXhyQsV2tFFOM-b7YQJf_ZXtg19Phj-5c_GBoVVO9t3VV2u/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:22,745 - INFO - CSV shape for babra: (27, 4)
+2025-08-18 17:25:22,748 - INFO - Extracted 9 price entries for babra
+2025-08-18 17:25:23,750 - INFO - Extracting CSV data for jamjodhpur from https://docs.google.com/spreadsheets/d/e/2PACX-1vSaYaQlggpjvd6a8Khiwk6q1Nvy-zmXRTLtxYTvj4v3lDeNvFbW5spJy3PlgOrkcTX7x5Q05efETPv9/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:25,656 - INFO - CSV shape for jamjodhpur: (43, 4)
+2025-08-18 17:25:25,659 - INFO - Extracted 22 price entries for jamjodhpur
+2025-08-18 17:25:26,662 - INFO - Extracting CSV data for himatnagar from https://docs.google.com/spreadsheets/d/e/2PACX-1vTCEPIs-vDVoZhwNK4VdKiiG3uyAsB5BazosmHsO_ejrEIMgTmf3KSullbrIgIc7aMehhmycM-M1bCI/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:27,705 - INFO - CSV shape for himatnagar: (30, 4)
+2025-08-18 17:25:27,709 - INFO - Extracted 11 price entries for himatnagar
+2025-08-18 17:25:28,712 - INFO - Extracting CSV data for visnagar from https://docs.google.com/spreadsheets/d/e/2PACX-1vT4cmaSa8RVYgUNe2ZiGKd7qcHIED2rC9ATvoTFMOOxyvv9XIkfHLruhHGcAqHzb-5iV0oWJ8joHc8I/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:30,481 - INFO - CSV shape for visnagar: (35, 4)
+2025-08-18 17:25:30,483 - INFO - Extracted 15 price entries for visnagar
+2025-08-18 17:25:31,485 - INFO - Extracting CSV data for deesa from https://docs.google.com/spreadsheets/d/e/2PACX-1vTN8Jy3yp17lW0c43sCLHrjpeCIEs11rU0T8eZQYgsymiT00ba88eyNuTUEohgN2BqMtte8CcMyOp_C/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:32,620 - INFO - CSV shape for deesa: (36, 4)
+2025-08-18 17:25:32,621 - INFO - Extracted 12 price entries for deesa
+2025-08-18 17:25:33,623 - INFO - Extracting CSV data for unjha from https://docs.google.com/spreadsheets/d/e/2PACX-1vQWnLPcKz58FeauaSqk55PKsmaEfAtQ06KmcjyMlOGsY28Fl6qQ6aMquYPuMEWrb6jGv8A6hOM4u2Pd/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:34,769 - INFO - CSV shape for unjha: (17, 4)
+2025-08-18 17:25:34,770 - INFO - Extracted 8 price entries for unjha
+2025-08-18 17:25:35,771 - INFO - Extracting CSV data for gondal from https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv
+2025-08-18 17:25:37,184 - INFO - CSV shape for gondal: (69, 4)
+2025-08-18 17:25:37,186 - INFO - Extracted 23 price entries for gondal
+2025-08-18 17:25:38,202 - INFO - Created comprehensive reports with 254 total entries
+2025-08-18 17:25:38,202 - INFO - Cities covered: 15
+2025-08-18 17:25:38,203 - INFO - Unique items: 98
+2025-08-18 17:25:38,203 - INFO - CSV extraction completed successfully!
+2025-08-18 17:25:38,203 - INFO - Total entries extracted: 254
+2025-08-18 17:25:38,203 - INFO - Files saved in: csv_google_sheets_data

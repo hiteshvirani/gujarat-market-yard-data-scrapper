@@ -1,0 +1,8 @@
+category,item_name_count,min_price_min,min_price_max,min_price_mean,max_price_min,max_price_max,max_price_mean,city_nunique
+Cotton & Fiber,12,66.0,1631.0,1078.33,975.0,1672.0,1441.9,7
+Grains & Cereals,47,201.0,1250.0,550.23,339.0,1425.0,683.43,14
+Oilseeds,14,1110.0,3840.0,2211.57,1910.0,4115.0,3001.82,10
+Other,67,39.0,5575.0,1369.54,675.0,7191.0,1847.63,15
+Pulses & Legumes,50,20.0,1676.0,768.84,953.0,1965.0,1225.08,14
+Spices,14,455.0,2825.0,1198.86,871.0,3580.0,1796.43,9
+Vegetables,4,50.0,250.0,115.5,116.0,425.0,304.25,2

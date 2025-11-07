@@ -1,0 +1,483 @@
+[
+  {
+    "item_name": "ગોંડલ માર્કેટયાર્ડ ભાવ",
+    "min_price": 2001.0,
+    "max_price": null,
+    "unit": "per kg",
+    "prices_found": [
+      2001.0
+    ],
+    "raw_text": "2001 ગોંડલ માર્કેટયાર્ડ ભાવ  ",
+    "city": "gondal",
+    "row_index": 0,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184219",
+    "raw_data": [
+      "2001",
+      "ગોંડલ માર્કેટયાર્ડ ભાવ",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "તારીખ: 12-8-2025",
+    "min_price": 12.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      12.0,
+      2025.0
+    ],
+    "raw_text": " તારીખ: 12-8-2025  ",
+    "city": "gondal",
+    "row_index": 1,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184292",
+    "raw_data": [
+      "",
+      "તારીખ: 12-8-2025",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "20kg",
+    "min_price": 20.0,
+    "max_price": null,
+    "unit": "kg",
+    "prices_found": [
+      20.0
+    ],
+    "raw_text": " 20kg  ",
+    "city": "gondal",
+    "row_index": 2,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184349",
+    "raw_data": [
+      "",
+      "20kg",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "નોંધ: જન્માષ્ટમીની 14-8 થી 19-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+    "min_price": 14.0,
+    "max_price": 2025.0,
+    "unit": "per kg",
+    "prices_found": [
+      14.0,
+      19.0,
+      2025.0
+    ],
+    "raw_text": " નોંધ: જન્માષ્ટમીની 14-8 થી 19-8-2025 સુધી યાર્ડમાં રજા રહેશે.  ",
+    "city": "gondal",
+    "row_index": 4,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184446",
+    "raw_data": [
+      "",
+      "નોંધ: જન્માષ્ટમીની 14-8 થી 19-8-2025 સુધી યાર્ડમાં રજા રહેશે.",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "ઘઉં",
+    "min_price": 536.0,
+    "max_price": 578.0,
+    "unit": "per kg",
+    "prices_found": [
+      536.0,
+      578.0
+    ],
+    "raw_text": " ઘઉં  536 578",
+    "city": "gondal",
+    "row_index": 7,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184566",
+    "raw_data": [
+      "",
+      "ઘઉં ",
+      "536",
+      "578"
+    ]
+  },
+  {
+    "item_name": "ઘઉં ટુકડા",
+    "min_price": 538.0,
+    "max_price": 612.0,
+    "unit": "per kg",
+    "prices_found": [
+      538.0,
+      612.0
+    ],
+    "raw_text": " ઘઉં ટુકડા 538 612",
+    "city": "gondal",
+    "row_index": 8,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184619",
+    "raw_data": [
+      "",
+      "ઘઉં ટુકડા",
+      "538",
+      "612"
+    ]
+  },
+  {
+    "item_name": "કપાસ",
+    "min_price": 1191.0,
+    "max_price": 1616.0,
+    "unit": "per kg",
+    "prices_found": [
+      1191.0,
+      1616.0
+    ],
+    "raw_text": " કપાસ 1191 1616",
+    "city": "gondal",
+    "row_index": 10,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184700",
+    "raw_data": [
+      "",
+      "કપાસ",
+      "1191",
+      "1616"
+    ]
+  },
+  {
+    "item_name": "મગફળી જીણી",
+    "min_price": 751.0,
+    "max_price": 1026.0,
+    "unit": "per kg",
+    "prices_found": [
+      751.0,
+      1026.0
+    ],
+    "raw_text": " મગફળી જીણી 751 1026",
+    "city": "gondal",
+    "row_index": 11,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184751",
+    "raw_data": [
+      "",
+      "મગફળી જીણી",
+      "751",
+      "1026"
+    ]
+  },
+  {
+    "item_name": "મગફળી જાડી",
+    "min_price": 761.0,
+    "max_price": 1206.0,
+    "unit": "per kg",
+    "prices_found": [
+      761.0,
+      1206.0
+    ],
+    "raw_text": " મગફળી જાડી 761 1206",
+    "city": "gondal",
+    "row_index": 12,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184799",
+    "raw_data": [
+      "",
+      "મગફળી જાડી",
+      "761",
+      "1206"
+    ]
+  },
+  {
+    "item_name": "મગફળી નવી",
+    "min_price": 650.0,
+    "max_price": 1121.0,
+    "unit": "per kg",
+    "prices_found": [
+      650.0,
+      1121.0
+    ],
+    "raw_text": " મગફળી નવી 650 1121",
+    "city": "gondal",
+    "row_index": 13,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184848",
+    "raw_data": [
+      "",
+      "મગફળી નવી",
+      "650",
+      "1121"
+    ]
+  },
+  {
+    "item_name": "મગફળી નં.૬૬",
+    "min_price": 66.0,
+    "max_price": null,
+    "unit": "per kg",
+    "prices_found": [
+      66.0
+    ],
+    "raw_text": " મગફળી નં.૬૬  ",
+    "city": "gondal",
+    "row_index": 14,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184897",
+    "raw_data": [
+      "",
+      "મગફળી નં.૬૬",
+      "",
+      ""
+    ]
+  },
+  {
+    "item_name": "સીંગદાણા",
+    "min_price": 1201.0,
+    "max_price": 1381.0,
+    "unit": "per kg",
+    "prices_found": [
+      1201.0,
+      1381.0
+    ],
+    "raw_text": " સીંગદાણા  1201 1381",
+    "city": "gondal",
+    "row_index": 15,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184946",
+    "raw_data": [
+      "",
+      "સીંગદાણા ",
+      "1201",
+      "1381"
+    ]
+  },
+  {
+    "item_name": "શીંગ ફાડા",
+    "min_price": 851.0,
+    "max_price": 991.0,
+    "unit": "per kg",
+    "prices_found": [
+      851.0,
+      991.0
+    ],
+    "raw_text": " શીંગ ફાડા 851 991",
+    "city": "gondal",
+    "row_index": 16,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.184995",
+    "raw_data": [
+      "",
+      "શીંગ ફાડા",
+      "851",
+      "991"
+    ]
+  },
+  {
+    "item_name": "એરંડા",
+    "min_price": 876.0,
+    "max_price": 1306.0,
+    "unit": "per kg",
+    "prices_found": [
+      876.0,
+      1306.0
+    ],
+    "raw_text": " એરંડા 876 1306",
+    "city": "gondal",
+    "row_index": 17,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.185041",
+    "raw_data": [
+      "",
+      "એરંડા",
+      "876",
+      "1306"
+    ]
+  },
+  {
+    "item_name": "તલ લાલ",
+    "min_price": 2001.0,
+    "max_price": 2100.0,
+    "unit": "per kg",
+    "prices_found": [
+      2001.0,
+      2100.0
+    ],
+    "raw_text": " તલ લાલ 2001 2100",
+    "city": "gondal",
+    "row_index": 20,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.185153",
+    "raw_data": [
+      "",
+      "તલ લાલ",
+      "2001",
+      "2100"
+    ]
+  },
+  {
+    "item_name": "જીરૂ",
+    "min_price": 2851.0,
+    "max_price": 3701.0,
+    "unit": "per kg",
+    "prices_found": [
+      2851.0,
+      3701.0
+    ],
+    "raw_text": " જીરૂ 2851 3,701",
+    "city": "gondal",
+    "row_index": 21,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.185202",
+    "raw_data": [
+      "",
+      "જીરૂ",
+      "2851",
+      "3,701"
+    ]
+  },
+  {
+    "item_name": "ધાણા",
+    "min_price": 951.0,
+    "max_price": 1501.0,
+    "unit": "per kg",
+    "prices_found": [
+      951.0,
+      1501.0
+    ],
+    "raw_text": " ધાણા 951 1501",
+    "city": "gondal",
+    "row_index": 26,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.185384",
+    "raw_data": [
+      "",
+      "ધાણા",
+      "951",
+      "1501"
+    ]
+  },
+  {
+    "item_name": "ધાણી",
+    "min_price": 1051.0,
+    "max_price": 1651.0,
+    "unit": "per kg",
+    "prices_found": [
+      1051.0,
+      1651.0
+    ],
+    "raw_text": " ધાણી 1051 1651",
+    "city": "gondal",
+    "row_index": 27,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.185432",
+    "raw_data": [
+      "",
+      "ધાણી",
+      "1051",
+      "1651"
+    ]
+  },
+  {
+    "item_name": "લસણ",
+    "min_price": 491.0,
+    "max_price": 851.0,
+    "unit": "per kg",
+    "prices_found": [
+      491.0,
+      851.0
+    ],
+    "raw_text": " લસણ  491 851",
+    "city": "gondal",
+    "row_index": 33,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.185643",
+    "raw_data": [
+      "",
+      "લસણ ",
+      "491",
+      "851"
+    ]
+  },
+  {
+    "item_name": "ડુંગળી",
+    "min_price": 81.0,
+    "max_price": 366.0,
+    "unit": "per kg",
+    "prices_found": [
+      81.0,
+      366.0
+    ],
+    "raw_text": " ડુંગળી  81 366",
+    "city": "gondal",
+    "row_index": 35,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.185725",
+    "raw_data": [
+      "",
+      "ડુંગળી ",
+      "81",
+      "366"
+    ]
+  },
+  {
+    "item_name": "ડુંગળી સફેદ",
+    "min_price": 81.0,
+    "max_price": 116.0,
+    "unit": "per kg",
+    "prices_found": [
+      81.0,
+      116.0
+    ],
+    "raw_text": " ડુંગળી સફેદ 81 116",
+    "city": "gondal",
+    "row_index": 36,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.185772",
+    "raw_data": [
+      "",
+      "ડુંગળી સફેદ",
+      "81",
+      "116"
+    ]
+  },
+  {
+    "item_name": "અડદ",
+    "min_price": 1001.0,
+    "max_price": 1391.0,
+    "unit": "per kg",
+    "prices_found": [
+      1001.0,
+      1391.0
+    ],
+    "raw_text": " અડદ 1001 1391",
+    "city": "gondal",
+    "row_index": 46,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.186105",
+    "raw_data": [
+      "",
+      "અડદ",
+      "1001",
+      "1391"
+    ]
+  },
+  {
+    "item_name": "ગોગળી",
+    "min_price": 500.0,
+    "max_price": 991.0,
+    "unit": "per kg",
+    "prices_found": [
+      500.0,
+      991.0
+    ],
+    "raw_text": " ગોગળી 500 991",
+    "city": "gondal",
+    "row_index": 61,
+    "csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRw1oBvr-Lodn3gwAVcEWouzTHY8FGwlzZVNGKashlSFucjFjRXoyLJwRMq_52mq-CDKKWIPC9tMLqy/pub?gid=0&single=true&output=csv",
+    "timestamp": "2025-08-18T17:25:37.186583",
+    "raw_data": [
+      "",
+      "ગોગળી",
+      "500",
+      "991"
+    ]
+  }
+]

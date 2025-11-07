@@ -1,0 +1,60 @@
+{
+  "extraction_timestamp": "2025-08-18T17:25:39.615605",
+  "total_items": 208,
+  "unique_items": 83,
+  "cities_covered": 15,
+  "categories_found": 7,
+  "price_range": {
+    "minimum": 20.0,
+    "maximum": 7191.0,
+    "average_min": 1044.2788461538462,
+    "average_max": 1446.2393617021276
+  },
+  "category_breakdown": {
+    "Cotton & Fiber": 12,
+    "Grains & Cereals": 47,
+    "Oilseeds": 14,
+    "Other": 67,
+    "Pulses & Legumes": 50,
+    "Spices": 14,
+    "Vegetables": 4
+  },
+  "city_breakdown": {
+    "amreli": 23,
+    "babra": 6,
+    "bhavnagar": 9,
+    "botad": 11,
+    "deesa": 9,
+    "gondal": 19,
+    "himatnagar": 8,
+    "jamjodhpur": 19,
+    "jamnagar": 19,
+    "junagadh": 15,
+    "kodinar": 11,
+    "morbi": 10,
+    "rajkot": 32,
+    "unjha": 5,
+    "visnagar": 12
+  },
+  "top_cities_by_items": {
+    "rajkot": 32,
+    "amreli": 23,
+    "jamnagar": 19,
+    "jamjodhpur": 19,
+    "gondal": 19,
+    "junagadh": 15,
+    "visnagar": 12,
+    "botad": 11,
+    "kodinar": 11,
+    "morbi": 10
+  },
+  "categories": [
+    "Cotton & Fiber",
+    "Grains & Cereals",
+    "Oilseeds",
+    "Pulses & Legumes",
+    "Other",
+    "Spices",
+    "Vegetables"
+  ]
+}
